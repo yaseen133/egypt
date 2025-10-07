@@ -1,0 +1,28 @@
+header{
+    background-color: rgb(242, 225, 204);
+    border: 5px rgb(164, 122, 7) solid;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block ;
+    color: rgb(108, 86, 5);
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(178, 122, 18);
+
+}
+
+h1{
+    margin-bottom: 50px;
+    border: 2px rgb(141, 96, 33) solid;
+    padding: 20px;
+    text-align: center;
+}
+iframe{
+    border: 5px black solid;
+    width: 1500px;
+}
